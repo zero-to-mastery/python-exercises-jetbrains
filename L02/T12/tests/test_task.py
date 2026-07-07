@@ -15,7 +15,7 @@ class TestCase(unittest.TestCase):
     task_name = 'sets'
     task_file = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-        'Sets.py'
+        'ExerciseSets.py'
     )
 
     def setUp(self):
