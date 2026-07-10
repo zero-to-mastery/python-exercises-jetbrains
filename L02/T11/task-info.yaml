@@ -3,7 +3,7 @@ custom_name: Dictionary Methods
 files:
   - name: task.md
     visible: false
-  - name: Dictionaries.py
+  - name: ExerciseDictionaryMethods.py
     visible: true
     placeholders:
       - offset: 287

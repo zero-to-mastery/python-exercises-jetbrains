@@ -15,7 +15,7 @@ class TestCase(unittest.TestCase):
     task_name = 'dictionaries_exercise'
     task_file = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-        'Dictionaries.py'
+        'ExerciseDictionaryMethods.py'
     )
 
     def setUp(self):
